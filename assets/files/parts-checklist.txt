@@ -1,0 +1,6 @@
+Augsphere Labs | Robotic arm planning checklist
+Printed parts: base, shells, joint covers, gripper fingers.
+Hardware: matched servos, controller, power supply, wiring and fasteners.
+Ask your lab instructor to confirm build volume, material, nozzle size and hardware specifications.
+Practice file: cube.stl, 20 mm on each side. Check scale before slicing.
+Concept preview only. Final assembly files and quantities are pending validation.
