@@ -1,7 +1,7 @@
 /* All of the words on the site live here.
    After editing, run:  node tools/build.mjs  */
 
-const EMAIL = 'aatif@augsphere.com'
+const EMAIL = 'ask@augsphere.com'
 const SLOGAN = 'Creativity out of curiosity'
 
 /* ---------- Pages ---------- */
